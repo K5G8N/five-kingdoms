@@ -1,4 +1,4 @@
-# Beş Krallık: İstila / Five Kingdoms: Invasion
+# Five Kingdoms: Invasion
 
 Oyunun gizlilik, koşullar, satın alma, veri silme ve destek sayfaları. / Privacy, terms, purchases, data deletion and support pages of the game.
 
