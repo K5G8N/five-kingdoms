@@ -38,3 +38,6 @@ td.s{text-align:right;white-space:nowrap}
 .dugme{display:inline-block;background:var(--altin);border:3px solid var(--murekkep);box-shadow:4px 4px 0 var(--murekkep);padding:9px 18px;font-weight:700;color:var(--murekkep);text-decoration:none}
 footer{color:var(--murekkep);font-size:15px;text-align:center;margin-top:22px}
 @media (max-width:560px){.tablo table{font-size:15px}nav a.dil{margin-left:0}main{padding:20px 16px}}
+
+.kaydir{display:none;font-size:14px;color:var(--soluk,#6b6480)}
+@media (max-width:820px){.kaydir{display:block}.sabit td:first-child,.sabit th[rowspan]{position:sticky;left:0;background:#fffaf0;box-shadow:2px 0 0 #2a2140}.sabit th[rowspan]{background:var(--kum)}}
