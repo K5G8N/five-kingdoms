@@ -1,0 +1,40 @@
+:root{color-scheme:light;--murekkep:#2a1f3d;--soluk:#6a5f80;--kagit:#fffaf0;--kum:#f6e7c8;--altin:#ffc446;--mavi:#2f6fd0;--mor:#7a4fc0;--yesil:#2f9a5a;font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:16px}
+body{margin:0;color:var(--murekkep);background:#a9c8f2}
+a{color:var(--mavi);overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--altin);outline-offset:2px}
+.gok{background:#a9c8f2 url(zemin.png) center bottom/cover no-repeat;image-rendering:pixelated;border-bottom:4px solid var(--murekkep);text-align:center;padding:26px 16px 20px}
+.gok img{image-rendering:pixelated;max-width:100%;height:auto}
+.gok .kahraman{display:block;margin:26px auto 0;width:min(477px,88%)}
+.gok.kisa{padding:14px 16px}
+.gok.kisa .logo{width:min(260px,64%)}
+.sar{width:min(880px,calc(100% - 24px));margin:22px auto 40px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+nav a{background:var(--kagit);border:3px solid var(--murekkep);color:var(--murekkep);text-decoration:none;font-weight:700;font-size:15px;padding:5px 12px;box-shadow:3px 3px 0 var(--murekkep)}
+nav a:hover,nav a[aria-current]{background:var(--altin)}
+nav a.dil{margin-left:auto;background:#d9f2e2}
+main{background:var(--kagit);border:4px solid var(--murekkep);box-shadow:6px 6px 0 rgba(42,31,61,.55);padding:clamp(20px,4.5vw,44px)}
+h1{font-size:clamp(27px,5vw,38px);line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h2{font-size:22px;line-height:1.3;margin:34px 0 8px;padding-top:14px;border-top:3px dotted #d9c9a4;text-wrap:balance}
+h3{font-size:18px;margin:22px 0 4px}
+p{margin:10px 0;max-width:68ch}
+ul,ol{padding-left:24px;max-width:68ch}
+li{margin:6px 0}
+.tarih{color:var(--soluk);font-size:15px;margin:0 0 18px}
+.ozet{background:#e3f4e6;border:3px solid var(--murekkep);padding:14px 18px;margin:18px 0}
+.ozet ul{margin:6px 0}
+.not{background:var(--kum);border-left:6px solid var(--altin);padding:10px 16px;margin:16px 0}
+.tablo{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;font-variant-numeric:tabular-nums}
+th,td{border:2px solid var(--murekkep);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--kum)}
+td.s{text-align:right;white-space:nowrap}
+.kart{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:20px 0 6px}
+.kart a{display:block;background:#fff;border:3px solid var(--murekkep);box-shadow:4px 4px 0 var(--murekkep);padding:14px 16px;color:var(--murekkep);text-decoration:none}
+.kart a:hover{background:#fff3d2}
+.kart b{display:block;font-size:19px}
+.kart span{color:var(--soluk);font-size:15px;line-height:1.5;display:block}
+.dugme{display:inline-block;background:var(--altin);border:3px solid var(--murekkep);box-shadow:4px 4px 0 var(--murekkep);padding:9px 18px;font-weight:700;color:var(--murekkep);text-decoration:none}
+footer{color:var(--murekkep);font-size:15px;text-align:center;margin-top:22px}
+@media (max-width:560px){.tablo table{font-size:15px}nav a.dil{margin-left:0}main{padding:20px 16px}}
